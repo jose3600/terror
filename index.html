@@ -15,7 +15,7 @@
 }
 
 .hover-image:hover {
-  content: url(./img/jack2.jpg); /* Substitui a imagem ao passar o mouse */
+  content: url(jack2.jpg); /* Substitui a imagem ao passar o mouse */
 }
     .container {
       text-align: center;
@@ -26,11 +26,11 @@
 <center><h1>Passe por Cima</h1></center>
 <!-- Imagem com evento de hover -->
  <div class="container">
-<img src="./img/jack3.jpg" alt="Imagem com Áudio" data-hover="./img/jack2.jpg" class="hover-image" onmouseover="playAudio()" onmouseout="pauseAudio()" height="500" width="500">
+<img src="jack3.jpg" alt="Imagem com Áudio" data-hover="jack2.jpg" class="hover-image" onmouseover="playAudio()" onmouseout="pauseAudio()" height="500" width="500">
 
 </div>
 <!-- Áudio -->
-<audio id="audio" src="./audio/jumpscare-94984.mp3" preload="auto"></audio>
+<audio id="audio" src="jumpscare-94984.mp3" preload="auto"></audio>
 
 <script>
     var audio = document.getElementById("audio");
