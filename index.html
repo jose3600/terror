@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagem com Áudio ao Passar o Mouse</title>
+    <style>
+        .imagem {
+            width: 100px; /* Ajuste o tamanho da imagem */
+            height: 100px;
+            cursor: pointer;
+        }
+        .hover-image {
+  transition: all 0.3s ease-in-out; /* Adiciona uma transição suave */
+}
+
+.hover-image:hover {
+  content: url(./img/jack2.jpg); /* Substitui a imagem ao passar o mouse */
+}
+    .container {
+      text-align: center;
+    }
+    </style>
+</head>
+<body>
+<center><h1>Passe por Cima</h1></center>
+<!-- Imagem com evento de hover -->
+ <div class="container">
+<img src="./img/jack3.jpg" alt="Imagem com Áudio" data-hover="./img/jack2.jpg" class="hover-image" onmouseover="playAudio()" onmouseout="pauseAudio()" height="500" width="500">
+
+</div>
+<!-- Áudio -->
+<audio id="audio" src="./audio/jumpscare-94984.mp3" preload="auto"></audio>
+
+<script>
+    var audio = document.getElementById("audio");
+
+    // Função para tocar o áudio
+    function playAudio() {
+        audio.play();
+    }
+
+    // Função para pausar o áudio quando o mouse sair da imagem
+    function pauseAudio() {
+        audio.pause();
+        audio.currentTime = 0; // Volta o áudio para o início
+    }
+</script>
+
+</body>
+</html>
